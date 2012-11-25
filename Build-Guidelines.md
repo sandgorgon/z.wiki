@@ -13,7 +13,7 @@ You are going to need the following things all set-up and accessible from a prom
 If you wanted to bundle the binaries then the next steps are needed.
 
 5. Go to _$Z_ROOT_
-6. Run the following command: **jar cmf MANIFEST.MF dist/z.jar -C bin . **
+6. Run the following command: **jar cmf MANIFEST.MF dist/z.jar -C bin .**
 7. That's it, from this point on $Z_ROOT/dist/z.jar contains the latest binary you made.
 
 # Notes...
