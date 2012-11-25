@@ -1,4 +1,4 @@
-# Tools
+You are going to need the following things all set-up and accessible from a prompt:
 
 * JDK v1.6 or greater
 * Scala v1.8.2 or greater 
