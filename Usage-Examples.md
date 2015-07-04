@@ -31,9 +31,9 @@ In the tagline of a window, say you have this piece of text:
 
     /home/sandgorgon/projects/z-master/bin/images Get Put Zerox Close
 
-If you B2, no highlighting - just a B2 action, right on top of Get, the action will be to get the contents of the directory given, provided that the text Get is not in the body of the window (due to B2 behavior mentioned above).
+If you B2, no highlighting - just a B2 action, right on top of **Get**, the action will be to get the contents of the directory given, provided that the text Get is not in the body of the window (due to B2 behavior mentioned above).
 
-If you B2, no highlighting - just a B2 action, right on top of 'projects', the action that will be taken will be to open a new window that shows you the contents of /home/sandgorgon/projects - assuming the B2 behavior again.  If you would have done a B2 right on top of 'z-master', the action will be... you guessed it, to open a new window that shows you the contents of /home/sandgorgon/projects/z-master.
+If you B2, no highlighting - just a B2 action, right on top of _'projects'_, the action that will be taken will be to open a new window that shows you the contents of /home/sandgorgon/projects - assuming the B2 behavior again.  If you would have done a B2 right on top of _'z-master'_, the action will be... you guessed it, to open a new window that shows you the contents of /home/sandgorgon/projects/z-master.
 
 Now, if you B2'ed on Bind on the same window, then you can essentially traverse the directory tree just by clicking on a section of the path and the window contents will update itself instead of opening many windows. This is what I prefer to do when traversing directory trees.
 
