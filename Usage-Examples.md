@@ -16,7 +16,7 @@ Opens **x.scala** in one column, and opens **y.scala** and **z.scala** in anothe
 
 ## The Behavior Of The B2 (right-click) Action
 
-With the latest release of the Z editor the need for the B3 button was removed and collapsed executing commands, and doing a Look action, to both be done using the B2 button.
+With the latest release of the Z editor the need for the B3 button was removed and so the B2 button can execute commands and perform the Look action as well.
 
 So when you B2 any piece of selected text (non-highlighted text just under the mouse pointer or a piece of highlighted text), then the following behavior is followed:
 
