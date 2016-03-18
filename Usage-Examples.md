@@ -39,3 +39,13 @@ Now, if you B2'ed on Bind on the same window, then you can essentially traverse 
 
 Of course, you can also B2 the directory contents shown in the window content or body and you can traverse the directory tree through there. Dot-dot (..) is recognized as well since it is a valid directory entry.
 
+# What if I need white space(s) as part of the parameters for a command I want to B2?
+
+Well, by the default the system assumes that when single quoted text is seen, the whole text in the single quoted text is considered one parameter and it will be passed in as such.
+
+For example, say you are in a window /home/sandgorgon/projects/myproj and you want to do an svn commit with a message. What I'd suggest to do is would be from the tagline of the window, I'd B2 the following text:
+
+    svn commit -m 'Code refactoring on xyz.scala file for Feature X'
+
+When the editor sees that the text in single quotes will be passed in to the system command execution as one parameter.
+
