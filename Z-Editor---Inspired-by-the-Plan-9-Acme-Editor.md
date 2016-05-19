@@ -2,4 +2,4 @@ The inspiration for this project was that I really liked how the acme interface 
 
 The editor is the one I use day-to-day at work in Windows and in Unix/Linux environments. So far, it has been working okay.
 
-You can find that the [Z Help Screen](https://github.com/sandgorgon/z/master/bin/help/main.txt) gives you a concise how-to on its usage.
+You can find that the [Z Help Screen](https://github.com/sandgorgon/z/blob/master/src/main/resources/help/main.txt) gives you a concise how-to on its usage.
